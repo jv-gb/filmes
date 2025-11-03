@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar Usuário</title>
+</head>
+<body>
+  <h1>Editar Usuário</h1>
+
+  <form method="post">
+    <label>Nome:</label><br>
+    <input name="nome" value="{{ usuario.nome }}"><br><br>
+
+    <label>Email:</label><br>
+    <input name="email" value="{{ usuario.email }}"><br><br>
+
+    <label>Senha:</label><br>
+    <input type="password" name="senha" value="{{ usuario.senha }}"><br><br>
+
+    <label>Gênero preferido:</label><br>
+    <input name="genero_preferido" value="{{ usuario.genero_preferido }}"><br><br>
+
+    <label>Idade:</label><br>
+    <input type="number" name="idade" value="{{ usuario.idade }}"><br><br>
+
+    <button type="submit">Salvar</button>
+  </form>
+
+  <br>
+  <a href="{{ url_for('index') }}">Voltar</a>
+</body>
+</html>
